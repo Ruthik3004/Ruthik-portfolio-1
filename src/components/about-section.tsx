@@ -57,14 +57,14 @@ export function AboutSection() {
           >
             <h3 className="text-2xl font-semibold mb-6">Hi, I'm Ruthik</h3>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              I'm a passionate creative professional specializing in graphic design and video editing. 
-              With experience at Quadrant Technologies and various freelance projects, I bring stories to life through 
-              compelling visual narratives and cinematic storytelling.
+              Hi, I’m Ruthik Murarkar. I’m a Graphic Designer and Video Editor who turns coffee into concepts and pixels into stories.
+
+For me, design is not just about making things look good, it’s about creating visuals that speak, connect, and sometimes even make people smile. I enjoy working on branding, social media designs, motion graphics, and cinematic video edits that blend creativity with purpose.
             </p>
             <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-              My approach combines aesthetic excellence with strategic creativity, ensuring every design and video 
-              not only captivates audiences but also effectively communicates the intended message. I believe in the 
-              power of visual storytelling to inspire and engage.
+              My style is minimal, cinematic, and playful. Think of it as your favorite movie trailer in design form. Whether it’s a logo, a poster, or a perfectly timed video cut, I aim to create visuals that stick with people.
+
+In short, I design, I edit, I create… and yes, I probably care way too much about finding the perfect font.
             </p>
             <motion.div
               whileHover={{ scale: 1.02 }}
