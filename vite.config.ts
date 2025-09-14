@@ -8,6 +8,7 @@ export default defineConfig({
   resolve: {
     extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],
     alias: {
+      '@': path.resolve(__dirname, './src'),
       'vaul@1.1.2': 'vaul',
       'sonner@2.0.3': 'sonner',
       'recharts@2.15.2': 'recharts',
@@ -46,17 +47,24 @@ export default defineConfig({
       '@radix-ui/react-aspect-ratio@1.1.2': '@radix-ui/react-aspect-ratio',
       '@radix-ui/react-alert-dialog@1.1.6': '@radix-ui/react-alert-dialog',
       '@radix-ui/react-accordion@1.2.3': '@radix-ui/react-accordion',
-      '@': path.resolve(__dirname, './src'),
-      // Example assets
+
+      // Figma assets
       'figma:asset/dd868d455ac01e09154a2f2e891b1ab14cd3f2dc.png': path.resolve(__dirname, './src/assets/dd868d455ac01e09154a2f2e891b1ab14cd3f2dc.png'),
       'figma:asset/c2d10dd85cc31ef80530cd2faeb9197aed804496.png': path.resolve(__dirname, './src/assets/c2d10dd85cc31ef80530cd2faeb9197aed804496.png'),
       'figma:asset/a19019561b2ffe62da27c35004f8014d92aad699.png': path.resolve(__dirname, './src/assets/a19019561b2ffe62da27c35004f8014d92aad699.png'),
-      // Add more assets as needed...
+      'figma:asset/919e82fb489495d75646ffa710c0ff468f9ced91.png': path.resolve(__dirname, './src/assets/919e82fb489495d75646ffa710c0ff468f9ced91.png'),
+      'figma:asset/8db1a737ae5d9914a8bd2104b65a22a9fc45e6e9.png': path.resolve(__dirname, './src/assets/8db1a737ae5d9914a8bd2104b65a22a9fc45e6e9.png'),
+      'figma:asset/89f8278c2581ec9383bb1b5baac1099bb7cad226.png': path.resolve(__dirname, './src/assets/89f8278c2581ec9383bb1b5baac1099bb7cad226.png'),
+      'figma:asset/365008c4d44ee1bc83205cb536564f877f1e4fec.png': path.resolve(__dirname, './src/assets/365008c4d44ee1bc83205cb536564f877f1e4fec.png'),
+      'figma:asset/3422f4b42369a40ac648f1a904e2d24f34075d32.png': path.resolve(__dirname, './src/assets/3422f4b42369a40ac648f1a904e2d24f34075d32.png'),
+      'figma:asset/2ff121a3ed8f16b771a6d3df6fe2137f4c06324c.png': path.resolve(__dirname, './src/assets/2ff121a3ed8f16b771a6d3df6fe2137f4c06324c.png'),
+      'figma:asset/28e742897efcf48a8f738df995718f40b4a1e579.png': path.resolve(__dirname, './src/assets/28e742897efcf48a8f738df995718f40b4a1e579.png'),
+      'figma:asset/17c9fd6d35705e41267858e2795e0f6faa35cf96.png': path.resolve(__dirname, './src/assets/17c9fd6d35705e41267858e2795e0f6faa35cf96.png'),
     },
   },
   build: {
     target: 'esnext',
-    outDir: 'dist', // Changed to "dist" to match Vercel default
+    outDir: 'dist', // must match vercel.json
   },
   server: {
     port: 3000,
