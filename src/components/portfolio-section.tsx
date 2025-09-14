@@ -33,9 +33,9 @@ const projects: Project[] = [
     category: "graphic",
     description: "Productivity app promotional design",
     image: nexaTechImage,
-    tags: ["App Design", "Product Marketing", "Tech Branding"],
+    tags: ["Social Media", "Product Marketing", "Tech Branding"],
     fullDescription: "Created a compelling promotional design for NexaFlow, a productivity application by NexaTech Solutions. The design emphasizes the AI-powered features and modern workflow automation capabilities through dynamic visuals and clean typography.",
-    tools: ["Adobe Illustrator", "Photoshop", "Figma"]
+    tools: ["Adobe Illustrator", "Photoshop"]
   },
   {
     id: "2",
@@ -45,7 +45,7 @@ const projects: Project[] = [
     image: soulSyncImage,
     tags: ["Fitness", "App Marketing", "Lifestyle Design"],
     fullDescription: "Designed promotional material for SoulSync, a comprehensive fitness and wellness application. The design captures the energy and motivation of active lifestyle while highlighting key features like personalized routines and sleep tracking.",
-    tools: ["Adobe Illustrator", "Photoshop", "InDesign"]
+    tools: ["Adobe Photosho"]
   },
   {
     id: "3",
@@ -55,7 +55,7 @@ const projects: Project[] = [
     image: craveCoImage,
     tags: ["Food Design", "Restaurant Marketing", "Social Media"],
     fullDescription: "Created an appetizing promotional design for Crave & Co.'s special biryani menu. The design emphasizes the authentic taste and quality ingredients while incorporating warm colors and textures that enhance the food's appeal.",
-    tools: ["Adobe Photoshop", "Illustrator", "After Effects"]
+    tools: ["Adobe Photoshop"]
   },
   {
     id: "4",
@@ -65,7 +65,7 @@ const projects: Project[] = [
     image: holiDesign,
     tags: ["Festival Design", "Social Media", "Corporate Branding"],
     fullDescription: "Created a vibrant and colorful Happy Holi celebration design for Quadrant Technologies. The design captures the joyful spirit of the festival with dynamic color splashes, traditional elements, and festive imagery while maintaining the company's professional brand identity.",
-    tools: ["Adobe Illustrator", "Photoshop", "After Effects"]
+    tools: ["Adobe Illustrator", "Photoshop"]
   },
   {
     id: "5",
@@ -75,7 +75,7 @@ const projects: Project[] = [
     image: shivaratriDesign,
     tags: ["Festival Design", "Religious", "Corporate Communication"],
     fullDescription: "Designed a spiritual and elegant Maha Shivaratri greeting for Quadrant Technologies. The design features Lord Shiva's serene illustration with modern typography and a harmonious color palette that conveys reverence while maintaining contemporary appeal.",
-    tools: ["Adobe Illustrator", "Photoshop", "InDesign"]
+    tools: ["Adobe Illustrator", "Photoshop"]
   },
   {
     id: "6",
@@ -85,7 +85,7 @@ const projects: Project[] = [
     image: janmashtamiDesign,
     tags: ["Festival Design", "Traditional", "Illustration"],
     fullDescription: "Created a charming Krishna Janmashtami celebration design featuring Lord Krishna in a modern work environment. The design beautifully blends traditional festival elements with contemporary workspace imagery, creating a unique and engaging visual narrative.",
-    tools: ["Adobe Illustrator", "Photoshop", "InDesign"]
+    tools: ["Adobe Illustrator", "Photoshop"]
   },
   {
     id: "12",
@@ -95,7 +95,7 @@ const projects: Project[] = [
     image: chiranjeeviFlyer,
     tags: ["Celebrity Design", "Birthday Flyer", "Fan Art"],
     fullDescription: "Designed a vibrant birthday celebration flyer for Megastar Chiranjeevi featuring multiple iconic looks and poses. The design captures the superstar's legendary screen presence with dynamic golden typography and cinematic lighting effects.",
-    tools: ["Adobe Photoshop", "Illustrator", "After Effects"]
+    tools: ["Adobe Photoshop", "Illustrator"]
   },
   {
     id: "13",
@@ -105,7 +105,7 @@ const projects: Project[] = [
     image: pawanKalyanFlyer1,
     tags: ["Movie Promotion", "Celebrity Design", "Power Star"],
     fullDescription: "Created a powerful promotional flyer celebrating Pawan Kalyan's birthday and the grand release of OG movie. The design features dramatic red tones, intense character portrayal, and bold typography that reflects the action-packed nature of the film.",
-    tools: ["Adobe Photoshop", "Illustrator", "Cinema 4D"]
+    tools: ["Adobe Photoshop", "AI"]
   },
   {
     id: "14",
@@ -115,7 +115,7 @@ const projects: Project[] = [
     image: pawanKalyanFlyer2,
     tags: ["Political Design", "Birthday Tribute", "Leadership"],
     fullDescription: "Designed an elegant birthday tribute flyer for Pawan Kalyan highlighting his role as Deputy CM of Andhra Pradesh. The design combines political leadership imagery with celebratory elements, featuring dynamic red geometric patterns and professional typography.",
-    tools: ["Adobe Photoshop", "Illustrator", "InDesign"]
+    tools: ["Adobe Photoshop", "Illustrator"]
   },
   {
     id: "7",

@@ -7,12 +7,12 @@ const experiences = [
   {
     company: "Quadrant Technologies",
     role: "Graphic Designer & Video Editor",
-    period: "2023 - Present",
+    period: "2024 - Present",
     description:
       "Led creative initiatives for multiple client projects, specializing in brand identity development and video content creation. Collaborated with cross-functional teams to deliver impactful visual solutions.",
     achievements: [
       "Increased client engagement by 40% through creative video campaigns",
-      "Designed brand identities for 15+ startups and established businesses",
+      "Designed brand identities and established businesses",
       "Streamlined design workflow reducing project turnaround time by 25%",
     ],
     skills: [
@@ -42,27 +42,27 @@ const experiences = [
 
 const testimonials = [
   {
-    name: "Sarah Johnson",
-    role: "Marketing Director",
-    company: "TechStart Inc.",
+    name: "Dhilip Kumar Sahebjad",
+    role: "Senior Project Manager",
+    company: "ADP.",
     content:
-      "Ruthik's creative vision transformed our brand identity completely. His attention to detail and ability to understand our vision made the collaboration seamless and enjoyable.",
+      "I worked with Ruthik on my personal project, and he delivered exactly what I requested, on time and with excellent quality. His professionalism and attention to detail made the collaboration seamless.",
     rating: 5,
   },
   {
-    name: "Michael Chen",
-    role: "CEO",
-    company: "Digital Solutions Co.",
+    name: "Vamsi krishna Tadi ",
+    role: "Award Winning Author",
+    company: "Freelancer",
     content:
-      "The video content Ruthik created for our product launch exceeded all expectations. His storytelling ability and technical expertise are truly exceptional.",
+      "Ruthik designed my book covers and all the images needed for my books. He is always easy to work with, collaborative, and makes the process enjoyable.",
     rating: 5,
   },
   {
-    name: "Emily Rodriguez",
-    role: "Product Manager",
-    company: "InnovateLab",
+    name: "Rachana",
+    role: "DevOps Cloud Engineer",
+    company: "ASSA ABLOY Group",
     content:
-      "Working with Ruthik on our brand's visual identity was a game-changer. He brought fresh perspectives and delivered designs that perfectly captured our company's essence.",
+      "Ruthik created a corporate video for my startup that perfectly captured my vision. The final product was concise, professional, and delivered exactly what I had envisioned.",
     rating: 5,
   },
 ];
