@@ -12,25 +12,25 @@ const socialLinks = [
   {
     name: "LinkedIn",
     icon: Linkedin,
-    href: "https://linkedin.com/in/ruthikmurarkar",
+    href: "https://www.linkedin.com/in/ruthik-murarkar-363693233/",
     color: "hover:text-blue-600"
   },
   {
     name: "Instagram",
     icon: Instagram,
-    href: "https://instagram.com/ruthikmurarkar",
+    href: "https://www.instagram.com/_ig_roxy_/?hl=bg",
     color: "hover:text-pink-600"
   },
   {
     name: "YouTube",
     icon: Youtube,
-    href: "https://youtube.com/@ruthikmurarkar",
+    href: "https://www.youtube.com/@riuk3508",
     color: "hover:text-red-600"
   },
   {
     name: "Email",
     icon: Mail,
-    href: "mailto:ruthik@example.com",
+    href: "mailto:ruthikmurarkar1212@gmail.com",
     color: "hover:text-green-600"
   }
 ]
@@ -189,7 +189,7 @@ export function ContactSection() {
                     </div>
                     <div>
                       <p className="font-medium">Email</p>
-                      <p className="text-sm text-muted-foreground">ruthik@example.com</p>
+                      <p className="text-sm text-muted-foreground">ruthikmurarkar1212@gmail.com</p>
                     </div>
                   </div>
                   
@@ -199,7 +199,7 @@ export function ContactSection() {
                     </div>
                     <div>
                       <p className="font-medium">Phone</p>
-                      <p className="text-sm text-muted-foreground">+91 XXXXX XXXXX</p>
+                      <p className="text-sm text-muted-foreground">+91 7386015676</p>
                     </div>
                   </div>
                   
@@ -209,7 +209,7 @@ export function ContactSection() {
                     </div>
                     <div>
                       <p className="font-medium">Location</p>
-                      <p className="text-sm text-muted-foreground">India</p>
+                      <p className="text-sm text-muted-foreground">Hyderabad, India</p>
                     </div>
                   </div>
                 </div>
