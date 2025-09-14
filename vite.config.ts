@@ -63,7 +63,7 @@ import dyadComponentTagger from '@dyad-sh/react-vite-component-tagger';
     },
     build: {
       target: 'esnext',
-      outDir: 'build',
+      outDir: 'dist',
     },
     server: {
       port: 3000,
