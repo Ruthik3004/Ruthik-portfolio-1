@@ -1,0 +1,1 @@
+Neural network functionality removed and replaced with CSS-based cinematic background in /components/hero-section.tsx

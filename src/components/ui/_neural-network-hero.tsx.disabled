@@ -1,0 +1,1 @@
+// Removed - neural network functionality replaced with CSS-based cinematic background
