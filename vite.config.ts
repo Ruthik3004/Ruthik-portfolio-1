@@ -1,10 +1,11 @@
+import dyadComponentTagger from '@dyad-sh/react-vite-component-tagger';
 
   import { defineConfig } from 'vite';
   import react from '@vitejs/plugin-react-swc';
   import path from 'path';
 
   export default defineConfig({
-    plugins: [react()],
+    plugins: [dyadComponentTagger(), react()],
     resolve: {
       extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],
       alias: {
