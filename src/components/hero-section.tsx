@@ -302,7 +302,7 @@ export function HeroSection() {
             }}
             transition={{ type: "spring", stiffness: 300 }}
           >
-            Crafting compelling visual narratives through innovative design and cinematic storytelling
+            Designing Visuals That Tell Your Story Through Creativity, Strategy, and Innovation.
           </motion.p>
         </motion.div>
 
