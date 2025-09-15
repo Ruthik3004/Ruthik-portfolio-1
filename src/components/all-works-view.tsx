@@ -21,6 +21,7 @@ type Project = {
   tags: string[]
   fullDescription: string
   tools: string[]
+  videoUrl?: string // Added optional videoUrl
 }
 
 const projects: Project[] = [
@@ -62,7 +63,8 @@ const projects: Project[] = [
     image: "https://images.unsplash.com/photo-1502209877429-d7c6df9eb3f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aWRlbyUyMGVkaXRpbmclMjB0aW1lbGluZXxlbnwxfHx8fDE3NTc3NjQ3Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     tags: ["Video Editing", "Motion Graphics", "Corporate"],
     fullDescription: "Produced and edited a dynamic corporate showreel showcasing company achievements and culture. Incorporated motion graphics, professional color grading, and engaging transitions to create a compelling narrative.",
-    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"]
+    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
+    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   },
   {
     id: "5",
@@ -72,7 +74,8 @@ const projects: Project[] = [
     image: "https://images.unsplash.com/photo-1575320854760-bfffc3550640?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aWRlbyUyMGVkaXRpbmclMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzU3NzU3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     tags: ["Social Media", "Short Form", "Content Creation"],
     fullDescription: "Created a series of engaging short-form video content for Instagram, focusing on brand storytelling and audience engagement. Optimized for mobile viewing with dynamic transitions and compelling narratives.",
-    tools: ["Adobe Premier Pro", "After Effects", "Canva"]
+    tools: ["Adobe Premier Pro", "After Effects", "Canva"],
+    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   },
   {
     id: "6",
@@ -82,7 +85,8 @@ const projects: Project[] = [
     image: "https://images.unsplash.com/photo-1693645325820-03c4be5b7031?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjaW5lbWElMjBjYW1lcmElMjBlcXVpcG1lbnR8ZW58MXx8fHwxNzU3ODQyNzA3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     tags: ["Documentary", "Travel", "Cinematic"],
     fullDescription: "Edited and color graded a compelling documentary showreel featuring travel footage from various locations. Focused on storytelling through visual narrative and emotional pacing.",
-    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"]
+    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
+    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   }
 ]
 

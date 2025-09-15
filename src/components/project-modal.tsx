@@ -12,6 +12,8 @@ interface ProjectModalProps {
     tags: string[];
     fullDescription: string;
     tools: string[];
+    category: "graphic" | "video"; // Added category
+    videoUrl?: string; // Added optional videoUrl
   } | null;
   isOpen: boolean;
   onClose: () => void;
@@ -19,6 +21,16 @@ interface ProjectModalProps {
 
 export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
   if (!isOpen || !project) return null;
+
+  const isVideoProject = project.category === "video";
+  const buttonText = isVideoProject ? "Play Video" : "View full size";
+  const buttonAction = () => {
+    if (isVideoProject && project.videoUrl) {
+      window.open(project.videoUrl, "_blank");
+    } else {
+      window.open(project.image, "_blank");
+    }
+  };
 
   return (
     <motion.div
@@ -91,9 +103,9 @@ export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
             <Button
               variant="default"
               className="bg-gradient-to-r from-blue-500 to-purple-500 text-white hover:from-blue-600 hover:to-purple-600"
-              onClick={() => window.open(project.image, "_blank")}
+              onClick={buttonAction} // Updated to use buttonAction
             >
-             View full size
+             {buttonText} {/* Updated to use buttonText */}
             </Button>
             <Button
               variant="outline"
