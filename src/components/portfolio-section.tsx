@@ -153,7 +153,7 @@ const projects: Project[] = [
     description: "Highlighting Quadrant’s global presence and technological expertise.",
     image: quadrantOverviewVideo, 
     tags: ["Social Media", "Short Form", "Content Creation"],
-    fullDescription: "Created a series of engaging short-form video content for Instagram, focusing on brand storytelling and audience engagement. Optimized for mobile viewing with dynamic transitions and compelling narratives.",
+    fullDescription: "Produced a corporate video presenting Quadrant’s office locations and core capabilities. The video integrated cinematic visuals, motion graphics, and brand-driven storytelling to demonstrate Quadrant’s global reach, innovation, and commitment to delivering cutting-edge IT solutions.",
     tools: ["Adobe Premier Pro", "After Effects", "Canva"],
     videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   },
