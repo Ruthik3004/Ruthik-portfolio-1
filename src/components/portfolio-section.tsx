@@ -122,12 +122,12 @@ const projects: Project[] = [
   {
     id: "15", 
     title: "Quadrant Technologies - 100K+ LinkedIn Followers",
-    category: "video", // Changed category to "video"
+    category: "Motion Graphics", // Changed category to "video"
     description: "Social media graphic celebrating 100K+ LinkedIn followers.",
     image: quadrant100kImage, 
-    tags: ["Social Media", "Milestone", "Corporate Branding", "LinkedIn"],
+    tags: ["Social Media", "Corporate Branding", "LinkedIn"],
     fullDescription: "Designed a celebratory graphic for Quadrant Technologies to announce and commemorate reaching over 100,000 followers on LinkedIn. The design uses vibrant colors and clear messaging to highlight this significant corporate milestone.",
-    tools: ["Adobe Illustrator", "Photoshop"]
+    tools: ["After Effects", "Adobe Premier Pro"]
   },
   {
     id: "7",
