@@ -154,8 +154,8 @@ const projects: Project[] = [
     image: quadrantOverviewVideo, 
     tags: ["Social Media", "Short Form", "Content Creation"],
     fullDescription: "Produced a corporate video presenting Quadrant’s office locations and core capabilities. The video integrated cinematic visuals, motion graphics, and brand-driven storytelling to demonstrate Quadrant’s global reach, innovation, and commitment to delivering cutting-edge IT solutions.",
-    tools: ["Adobe Premier Pro", "After Effects", "Canva"],
-    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
+    tools: ["Adobe Premier Pro", "After Effects"],
+    videoUrl: "https://drive.google.com/file/d/1RhcS8uDIyeY5vbECjTTgV2aRdVYdkcqY/view?usp=sharing" // Placeholder video URL
   },
   {
     id: "9",
