@@ -123,7 +123,7 @@ const projects: Project[] = [
     id: "7", // This is the project the user wants to update
     title: "Quadrant Technologies - 100K+ LinkedIn Followers",
     category: "video", // Changed category to "video"
-    description: "corporate Motion Graphics",
+    description: "Corporate Motion Graphics",
     image: quadrant100kImage, 
     tags: ["Video Editing", "Motion Graphics", "Corporate"],
     fullDescription: "Designed and produced a celebratory motion graphic to mark Quadrant reaching 100,000 followers on LinkedIn. The animation highlights brand identity with dynamic visuals, engaging typography, and smooth transitions, creating an impactful and professional social media milestone post.",
