@@ -138,7 +138,7 @@ const projects: Project[] = [
     tags: ["Video Editing", "Motion Graphics", "Corporate"],
     fullDescription: "Produced and edited a dynamic corporate showreel showcasing company achievements and culture. Incorporated motion graphics, professional color grading, and engaging transitions to create a compelling narrative.",
     tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
-    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
+    videoUrl: "https://drive.google.com/file/d/1G_0quzdet9OM6KhCmeugyF76vhhZZSND/view?usp=sharing" // Placeholder video URL
   },
   {
     id: "8",
