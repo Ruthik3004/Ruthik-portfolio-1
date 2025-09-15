@@ -177,7 +177,7 @@ const projects: Project[] = [
     tags: ["Motion Graphics", "Festival", "Wishes"],
     fullDescription: "Designed and animated motion graphics to celebrate Ganesh Chaturthi. The visuals blended traditional festive elements with modern animation techniques, creating an engaging and vibrant piece that captures the spirit of the occasion and spreads positivity on social media.",
     tools: ["Adobe Premier Pro", "After Effects"],
-    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
+    videoUrl: "https://drive.google.com/file/d/1ZT6Y69VuluTBMmy1eOix3QesVA_RWMHo/view?usp=sharing" // Placeholder video URL
   },
   {
     id: "11",
