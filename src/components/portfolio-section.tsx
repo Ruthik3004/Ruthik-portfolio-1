@@ -122,7 +122,7 @@ const projects: Project[] = [
   {
     id: "7", // This is the project the user wants to update
     title: "Quadrant Technologies - 100K+ LinkedIn Followers",
-    category: "Motion Graphics", // Changed category to "video"
+    category: "video", // Changed category to "video"
     description: "corporate Motion Graphics",
     image: quadrant100kImage, 
     tags: ["Video Editing", "Motion Graphics", "Corporate"],
