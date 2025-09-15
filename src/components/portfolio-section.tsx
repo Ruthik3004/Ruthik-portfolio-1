@@ -161,7 +161,7 @@ const projects: Project[] = [
     id: "9",
     title: "Bhaskar Gangipamula Birthday",
     category: "video",
-    description: "Travel documentary highlights reel",
+    description: "A heartfelt video celebrating visionary leadership.",
     image: bhaskarBirthdayVideo, 
     tags: ["Documentary", "Travel", "Cinematic"],
     fullDescription: "Edited and color graded a compelling documentary showreel featuring travel footage from various locations. Focused on storytelling through visual narrative and emotional pacing.",
