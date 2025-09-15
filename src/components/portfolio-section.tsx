@@ -136,8 +136,8 @@ const projects: Project[] = [
     description: "corporate Motion Graphics ",
     image: quadrant100kImage, // Corrected to use the imported 100k image
     tags: ["Video Editing", "Motion Graphics", "Corporate"],
-    fullDescription: "Produced and edited a dynamic corporate showreel showcasing company achievements and culture. Incorporated motion graphics, professional color grading, and engaging transitions to create a compelling narrative.",
-    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
+    fullDescription: "Designed and produced a celebratory motion graphic to mark Quadrant reaching 100,000 followers on LinkedIn. The animation highlights brand identity with dynamic visuals, engaging typography, and smooth transitions, creating an impactful and professional social media milestone post.",
+    tools: ["Adobe Premier Pro", "After Effects"],
     videoUrl: "https://drive.google.com/file/d/1G_0quzdet9OM6KhCmeugyF76vhhZZSND/view?usp=sharing" // Placeholder video URL
   },
   {
