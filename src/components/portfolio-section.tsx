@@ -144,7 +144,7 @@ const projects: Project[] = [
     tags: ["Event Video", "Corporate", "Intro"],
     fullDescription: "Created a promotional video for Quadrant’s participation in AWS, spotlighting the theme Meet Quadrant Experts at AWS. The video combined engaging visuals, motion graphics, and branding elements to highlight Quadrant’s expertise, build anticipation, and invite audiences to connect with industry leaders at the event.",
     tools: ["Adobe Premier Pro", "After Effects"],
-    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
+    videoUrl: "https://drive.google.com/file/d/1Q2Hu4ul0gKFXDE5S2VLXVpeXsKduFTj8/view?usp=sharing" // Placeholder video URL
   },
   {
     id: "8",
