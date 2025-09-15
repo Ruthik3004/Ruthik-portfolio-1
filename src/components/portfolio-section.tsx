@@ -131,9 +131,9 @@ const projects: Project[] = [
   },
   {
     id: "7",
-    title: "Corporate Video Edit",
-    category: "video",
-    description: "Professional corporate showreel",
+    title: "Quadrant Linkedin 100K",
+    category: "Motion Graphics",
+    description: "corporate Motion Graphics ",
     image: quadrant100kImage, // Corrected to use the imported 100k image
     tags: ["Video Editing", "Motion Graphics", "Corporate"],
     fullDescription: "Produced and edited a dynamic corporate showreel showcasing company achievements and culture. Incorporated motion graphics, professional color grading, and engaging transitions to create a compelling narrative.",
