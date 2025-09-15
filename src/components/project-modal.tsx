@@ -93,7 +93,7 @@ export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
               className="bg-gradient-to-r from-blue-500 to-purple-500 text-white hover:from-blue-600 hover:to-purple-600"
               onClick={() => window.open(project.image, "_blank")}
             >
-              Play Video
+              Full Size
             </Button>
             <Button
               variant="outline"
