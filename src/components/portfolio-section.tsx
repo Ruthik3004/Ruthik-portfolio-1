@@ -152,7 +152,7 @@ const projects: Project[] = [
     category: "video",
     description: "Highlighting Quadrant’s global presence and technological expertise.",
     image: quadrantOverviewVideo, 
-    tags: ["Social Media", "Short Form", "Content Creation"],
+    tags: ["Showcase", "Youtube", "Corporate Video"],
     fullDescription: "Produced a corporate video presenting Quadrant’s office locations and core capabilities. The video integrated cinematic visuals, motion graphics, and brand-driven storytelling to demonstrate Quadrant’s global reach, innovation, and commitment to delivering cutting-edge IT solutions.",
     tools: ["Adobe Premier Pro", "After Effects"],
     videoUrl: "https://drive.google.com/file/d/1RhcS8uDIyeY5vbECjTTgV2aRdVYdkcqY/view?usp=sharing" // Placeholder video URL
@@ -163,7 +163,7 @@ const projects: Project[] = [
     category: "video",
     description: "A heartfelt video celebrating visionary leadership.",
     image: bhaskarBirthdayVideo, 
-    tags: ["Documentary", "Travel", "Cinematic"],
+    tags: ["Birthday", "Intro", "Wishes"],
     fullDescription: "Created a tribute video to celebrate the birthday of Bhaskar Gangipamula, Founder and President of Quadrant Technologies. The video combined warm visuals, motion graphics, and thoughtful storytelling to honor his leadership, vision, and the positive impact he has had on the organization and its people.",
     tools: ["Adobe Premier Pro", "After Effects"],
     videoUrl: "https://drive.google.com/file/d/1Hnr9CxR3mtS9X0ozInexNGyOQBNY72yT/view?usp=sharing" // Placeholder video URL
@@ -174,7 +174,7 @@ const projects: Project[] = [
     category: "video",
     description: "Indie artist music video production",
     image: musicVideoEditImage, // Updated to use the new image
-    tags: ["Music Video", "Creative Editing", "Visual Effects"],
+    tags: ["Birthday", "Intro", "Wishes"],
     fullDescription: "Edited and produced a music video for an indie artist, incorporating creative visual effects, synchronized editing, and artistic color grading to complement the musical narrative.",
     tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
     videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
