@@ -181,7 +181,7 @@ const projects: Project[] = [
   },
   {
     id: "11",
-    title: "Wedding Highlight Reel",
+    title: "Quadrant OverView Video",
     category: "video",
     description: "Cinematic wedding videography",
     image: quadrantTechOverview, 
