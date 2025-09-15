@@ -120,32 +120,32 @@ const projects: Project[] = [
     tools: ["Adobe Photoshop", "Illustrator"]
   },
   {
-    id: "15", // New project ID
+    id: "15", 
     title: "Quadrant Technologies - 100K+ LinkedIn Followers",
-    category: "graphic",
+    category: "video", // Changed category to "video"
     description: "Social media graphic celebrating 100K+ LinkedIn followers.",
-    image: quadrant100kImage, // Using the newly uploaded image
+    image: quadrant100kImage, 
     tags: ["Social Media", "Milestone", "Corporate Branding", "LinkedIn"],
     fullDescription: "Designed a celebratory graphic for Quadrant Technologies to announce and commemorate reaching over 100,000 followers on LinkedIn. The design uses vibrant colors and clear messaging to highlight this significant corporate milestone.",
     tools: ["Adobe Illustrator", "Photoshop"]
   },
   {
     id: "7",
-    title: "Quadrant Linkedin 100K",
-    category: "Motion Graphics",
-    description: "corporate Motion Graphics ",
-    image: quadrant100kImage, // Corrected to use the imported 100k image
+    title: "Corporate Video Edit",
+    category: "video",
+    description: "Professional corporate showreel",
+    image: quadrant100kImage, 
     tags: ["Video Editing", "Motion Graphics", "Corporate"],
-    fullDescription: "Designed and produced a celebratory motion graphic to mark Quadrant reaching 100,000 followers on LinkedIn. The animation highlights brand identity with dynamic visuals, engaging typography, and smooth transitions, creating an impactful and professional social media milestone post.",
-    tools: ["Adobe Premier Pro", "After Effects"],
-    videoUrl: "https://drive.google.com/file/d/1G_0quzdet9OM6KhCmeugyF76vhhZZSND/view?usp=sharing" // Placeholder video URL
+    fullDescription: "Produced and edited a dynamic corporate showreel showcasing company achievements and culture. Incorporated motion graphics, professional color grading, and engaging transitions to create a compelling narrative.",
+    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
+    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   },
   {
     id: "8",
     title: "Social Media Campaign",
     category: "video",
     description: "Instagram video content series",
-    image: "https://images.unsplash.com/photo-1575320854760-bfffc3550640?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHx2aWRlbyUyMGVkaXRpbmcl20d3b3Jrc3BhY2V8ZW58MXx8fHwxNzU3NzU3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    image: "https://images.unsplash.com/photo-1575320854760-bfffc3550640?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHx2aWRlbyUyMGVkaXRpbmclMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzU3NzU3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     tags: ["Social Media", "Short Form", "Content Creation"],
     fullDescription: "Created a series of engaging short-form video content for Instagram, focusing on brand storytelling and audience engagement. Optimized for mobile viewing with dynamic transitions and compelling narratives.",
     tools: ["Adobe Premier Pro", "After Effects", "Canva"],
