@@ -172,7 +172,7 @@ const projects: Project[] = [
     id: "10",
     title: "Ganesh Chaturthi Motion Graphics",
     category: "video",
-    description: "Indie artist music video production",
+    description: "Festive visuals crafted with creativity and devotion.",
     image: musicVideoEditImage, // Updated to use the new image
     tags: ["Birthday", "Intro", "Wishes"],
     fullDescription: "Edited and produced a music video for an indie artist, incorporating creative visual effects, synchronized editing, and artistic color grading to complement the musical narrative.",
