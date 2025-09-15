@@ -64,7 +64,7 @@ export default defineConfig({
   },
   build: {
     target: 'esnext',
-    outDir: 'dist', // must match vercel.json
+    outDir: 'dist', // Changed back to 'dist'
   },
   server: {
     port: 3000,
