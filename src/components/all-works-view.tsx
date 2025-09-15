@@ -12,7 +12,10 @@ import nexaTechImage from 'figma:asset/365008c4d44ee1bc83205cb536564f877f1e4fec.
 import soulSyncImage from 'figma:asset/89f8278c2581ec9383bb1b5baac1099bb7cad226.png'
 import craveCoImage from 'figma:asset/919e82fb489495d75646ffa710c0ff468f9ced91.png'
 import quadrant100kImage from '../assets/100k.jpg'
-import awsEventVideoImage from '../assets/aws-event-video.png' // Import the new image
+import awsEventVideoImage from '../assets/aws-event-video.png' 
+import quadrantOverviewVideo from '../assets/quadrant_overview_video.png' // New import
+import bhaskarBirthdayVideo from '../assets/bhaskar_birthday_video.png' // New import
+import quadrantTechOverview from '../assets/quadrant_tech_overview.png' // New import
 
 type Project = {
   id: string
@@ -69,35 +72,57 @@ const projects: Project[] = [
     videoUrl: "https://drive.google.com/file/d/1G_0quzdet9OM6KhCmeugyF76vhhZZSND/view?usp=sharing" 
   },
   {
-    id: "16", // New project ID
+    id: "16", 
     title: "AWS Event Video",
     category: "video",
     description: "Highlight reel for an AWS summit event.",
-    image: awsEventVideoImage, // Updated to use the new image
+    image: awsEventVideoImage, 
     tags: ["Event Video", "Corporate", "Highlights"],
     fullDescription: "Created a dynamic highlight video for a major AWS event, capturing keynotes, attendee interactions, and product demonstrations. The video was designed to be fast-paced and engaging, suitable for post-event promotion and internal communication.",
     tools: ["Adobe Premier Pro", "After Effects"],
     videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   },
   {
-    id: "5",
+    id: "8",
     title: "Social Media Campaign",
     category: "video",
     description: "Instagram video content series",
-    image: "https://images.unsplash.com/photo-1575320854760-bfffc3550640?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHx2aWRlbyUyMGVkaXRpbmclMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzU3NzU3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    image: quadrantOverviewVideo, // Updated to use new image
     tags: ["Social Media", "Short Form", "Content Creation"],
     fullDescription: "Created a series of engaging short-form video content for Instagram, focusing on brand storytelling and audience engagement. Optimized for mobile viewing with dynamic transitions and compelling narratives.",
     tools: ["Adobe Premier Pro", "After Effects", "Canva"],
     videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   },
   {
-    id: "6",
+    id: "9",
     title: "Documentary Showreel",
     category: "video",
     description: "Travel documentary highlights reel",
-    image: "https://images.unsplash.com/photo-1693645325820-03c4be5b7031?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxjaW5lbWElMjBjYW1lcmElMjBlcXVpcG1lbnR8ZW58MXx8fHwxNzU3ODQyNzA3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    image: bhaskarBirthdayVideo, // Updated to use new image
     tags: ["Documentary", "Travel", "Cinematic"],
     fullDescription: "Edited and color graded a compelling documentary showreel featuring travel footage from various locations. Focused on storytelling through visual narrative and emotional pacing.",
+    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
+    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
+  },
+  {
+    id: "10",
+    title: "Music Video Edit",
+    category: "video",
+    description: "Indie artist music video production",
+    image: "https://images.unsplash.com/photo-1674319836004-f9cb376147c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxtdXNpYyUyMHN0dWRpbyUyMHJlY29yZGluZ3xlbnwxfHx8fDE3NTc4MzQ2OTl8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", // Keeping placeholder for now
+    tags: ["Music Video", "Creative Editing", "Visual Effects"],
+    fullDescription: "Edited and produced a music video for an indie artist, incorporating creative visual effects, synchronized editing, and artistic color grading to complement the musical narrative.",
+    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
+    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
+  },
+  {
+    id: "11",
+    title: "Wedding Highlight Reel",
+    category: "video",
+    description: "Cinematic wedding videography",
+    image: quadrantTechOverview, // Updated to use new image
+    tags: ["Wedding", "Cinematic", "Emotional"],
+    fullDescription: "Crafted an emotional wedding highlight reel that captures the essence of the couple's special day through thoughtful editing, beautiful color grading, and synchronized music selection.",
     tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
     videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   }

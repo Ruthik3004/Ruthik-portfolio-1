@@ -60,6 +60,9 @@ export default defineConfig({
       'figma:asset/2ff121a3ed8f16b771a6d3df6fe2137f4c06324c.png': path.resolve(__dirname, './src/assets/2ff121a3ed8f16b771a6d3df6fe2137f4c06324c.png'),
       'figma:asset/28e742897efcf48a8f738df995718f40b4a1e579.png': path.resolve(__dirname, './src/assets/28e742897efcf48a8f738df995718f40b4a1e579.png'),
       'figma:asset/17c9fd6d35705e41267858e2795e0f6faa35cf96.png': path.resolve(__dirname, './src/assets/17c9fd6d35705e41267858e2795e0f6faa35cf96.png'),
+      '../assets/quadrant_overview_video.png': path.resolve(__dirname, './src/assets/quadrant_overview_video.png'), // New asset
+      '../assets/bhaskar_birthday_video.png': path.resolve(__dirname, './src/assets/bhaskar_birthday_video.png'), // New asset
+      '../assets/quadrant_tech_overview.png': path.resolve(__dirname, './src/assets/quadrant_tech_overview.png'), // New asset
     },
   },
   build: {
