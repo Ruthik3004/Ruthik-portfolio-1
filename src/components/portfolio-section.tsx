@@ -119,13 +119,22 @@ const projects: Project[] = [
     fullDescription: "Designed an elegant birthday tribute flyer for Pawan Kalyan highlighting his role as Deputy CM of Andhra Pradesh. The design combines political leadership imagery with celebratory elements, featuring dynamic red geometric patterns and professional typography.",
     tools: ["Adobe Photoshop", "Illustrator"]
   },
- 
+  {
+    id: "15", // New project ID
+    title: "Quadrant Technologies - 100K+ LinkedIn Followers",
+    category: "graphic",
+    description: "Social media graphic celebrating 100K+ LinkedIn followers.",
+    image: quadrant100kImage, // Using the newly uploaded image
+    tags: ["Social Media", "Milestone", "Corporate Branding", "LinkedIn"],
+    fullDescription: "Designed a celebratory graphic for Quadrant Technologies to announce and commemorate reaching over 100,000 followers on LinkedIn. The design uses vibrant colors and clear messaging to highlight this significant corporate milestone.",
+    tools: ["Adobe Illustrator", "Photoshop"]
+  },
   {
     id: "7",
     title: "Corporate Video Edit",
     category: "video",
     description: "Professional corporate showreel",
-    image: "100k", 
+    image: quadrant100kImage, // Corrected to use the imported 100k image
     tags: ["Video Editing", "Motion Graphics", "Corporate"],
     fullDescription: "Produced and edited a dynamic corporate showreel showcasing company achievements and culture. Incorporated motion graphics, professional color grading, and engaging transitions to create a compelling narrative.",
     tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
@@ -136,7 +145,7 @@ const projects: Project[] = [
     title: "Social Media Campaign",
     category: "video",
     description: "Instagram video content series",
-    image: "https://images.unsplash.com/photo-1575320854760-bfffc3550640?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHx2aWRlbyUyMGVkaXRpbmclMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzU3NzU3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    image: "https://images.unsplash.com/photo-1575320854760-bfffc3550640?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHx2aWRlbyUyMGVkaXRpbmcl20d3b3Jrc3BhY2V8ZW58MXx8fHwxNzU3NzU3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     tags: ["Social Media", "Short Form", "Content Creation"],
     fullDescription: "Created a series of engaging short-form video content for Instagram, focusing on brand storytelling and audience engagement. Optimized for mobile viewing with dynamic transitions and compelling narratives.",
     tools: ["Adobe Premier Pro", "After Effects", "Canva"],
