@@ -120,15 +120,26 @@ const projects: Project[] = [
     tools: ["Adobe Photoshop", "Illustrator"]
   },
   {
-    id: "7", // This is the project the user wants to update
+    id: "7", 
     title: "Quadrant Technologies - 100K+ LinkedIn Followers",
-    category: "video", // Changed category to "video"
-    description: "Corporate Motion Graphics",
+    category: "video", 
+    description: "Professional corporate showreel",
     image: quadrant100kImage, 
     tags: ["Video Editing", "Motion Graphics", "Corporate"],
-    fullDescription: "Designed and produced a celebratory motion graphic to mark Quadrant reaching 100,000 followers on LinkedIn. The animation highlights brand identity with dynamic visuals, engaging typography, and smooth transitions, creating an impactful and professional social media milestone post.",
-    tools: ["Adobe Premier Pro", "After Effects"], // Updated tools
-    videoUrl: "https://drive.google.com/file/d/1G_0quzdet9OM6KhCmeugyF76vhhZZSND/view?usp=sharing" // Updated videoUrl
+    fullDescription: "Produced and edited a dynamic corporate showreel showcasing company achievements and culture. Incorporated motion graphics, professional color grading, and engaging transitions to create a compelling narrative.",
+    tools: ["Adobe Premier Pro", "After Effects"], 
+    videoUrl: "https://drive.google.com/file/d/1G_0quzdet9OM6KhCmeugyF76vhhZZSND/view?usp=sharing" 
+  },
+  {
+    id: "16", // New project ID
+    title: "AWS Event Video",
+    category: "video",
+    description: "Highlight reel for an AWS summit event.",
+    image: "https://images.unsplash.com/photo-1517292987719-0369a794cd81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxBV1MlMjBldmVudCUyMHZpZGVvfGVufDF8fHx8MTc1Nzg0MzYwMHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    tags: ["Event Video", "Corporate", "Highlights"],
+    fullDescription: "Created a dynamic highlight video for a major AWS event, capturing keynotes, attendee interactions, and product demonstrations. The video was designed to be fast-paced and engaging, suitable for post-event promotion and internal communication.",
+    tools: ["Adobe Premier Pro", "After Effects"],
+    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   },
   {
     id: "8",
