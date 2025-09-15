@@ -148,7 +148,7 @@ const projects: Project[] = [
   },
   {
     id: "8",
-    title: "Social Media Campaign",
+    title: "Quadrant Technologies Video",
     category: "video",
     description: "Instagram video content series",
     image: quadrantOverviewVideo, 
