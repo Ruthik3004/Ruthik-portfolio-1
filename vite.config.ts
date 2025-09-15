@@ -64,7 +64,7 @@ export default defineConfig({
   },
   build: {
     target: 'esnext',
-    outDir: 'dist', // Changed back to 'dist'
+    outDir: 'dist', // Explicitly setting to 'dist'
   },
   server: {
     port: 3000,
