@@ -122,7 +122,7 @@ const projects: Project[] = [
  
   {
     id: "7",
-    title: "Corporate Video Edit",
+    title: "Quadrant Technologies - 100K+ LinkedIn Followers",
     category: "video",
     description: "Professional corporate showreel",
     image: quadrant100kImage, 
