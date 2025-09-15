@@ -137,7 +137,7 @@ const projects: Project[] = [
   },
   {
     id: "16", 
-    title: "AWS Event Video",
+    title: "Meet Quadrant Experts at AWS",
     category: "video",
     description: "Meet our experts",
     image: awsEventVideoImage, 
