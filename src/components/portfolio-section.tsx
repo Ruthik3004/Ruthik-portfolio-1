@@ -123,12 +123,12 @@ const projects: Project[] = [
   {
     id: "7",
     title: "Quadrant Technologies - 100K+ LinkedIn Followers",
-    category: "video",
+    category: "Motion Graphics",
     description: "Professional corporate showreel",
     image: quadrant100kImage, 
     tags: ["Video Editing", "Motion Graphics", "Corporate"],
     fullDescription: "Produced and edited a dynamic corporate showreel showcasing company achievements and culture. Incorporated motion graphics, professional color grading, and engaging transitions to create a compelling narrative.",
-    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
+    tools: ["Adobe Premier Pro", "After Effects"],
     videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   },
   {
