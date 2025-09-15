@@ -186,8 +186,8 @@ const projects: Project[] = [
     description: "Showcasing Quadrant’s expertise, services, and global presence.",
     image: quadrantTechOverview, 
     tags: ["Overview", "Corporate Video", "capabilities"],
-    fullDescription: "Crafted an emotional wedding highlight reel that captures the essence of the couple's special day through thoughtful editing, beautiful color grading, and synchronized music selection.",
-    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
+    fullDescription: "Produced a comprehensive overview video for Quadrant Technologies, highlighting the company’s services, capabilities, and global presence. The video combined cinematic visuals, motion graphics, and branded storytelling to communicate Quadrant’s value proposition and engage clients and stakeholders effectively.",
+    tools: ["Adobe Premier Pro", "After Effects"],
     videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   }
 ]
