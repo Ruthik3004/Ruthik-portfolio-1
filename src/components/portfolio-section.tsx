@@ -174,9 +174,9 @@ const projects: Project[] = [
     category: "video",
     description: "Festive visuals crafted with creativity and devotion.",
     image: musicVideoEditImage, // Updated to use the new image
-    tags: ["Birthday", "Intro", "Wishes"],
-    fullDescription: "Edited and produced a music video for an indie artist, incorporating creative visual effects, synchronized editing, and artistic color grading to complement the musical narrative.",
-    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
+    tags: ["Motion Graphics", "Festivle", "Wishes"],
+    fullDescription: "Designed and animated motion graphics to celebrate Ganesh Chaturthi. The visuals blended traditional festive elements with modern animation techniques, creating an engaging and vibrant piece that captures the spirit of the occasion and spreads positivity on social media.",
+    tools: ["Adobe Premier Pro", "After Effects"],
     videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   },
   {
