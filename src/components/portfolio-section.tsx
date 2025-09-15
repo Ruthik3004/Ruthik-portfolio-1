@@ -119,16 +119,7 @@ const projects: Project[] = [
     fullDescription: "Designed an elegant birthday tribute flyer for Pawan Kalyan highlighting his role as Deputy CM of Andhra Pradesh. The design combines political leadership imagery with celebratory elements, featuring dynamic red geometric patterns and professional typography.",
     tools: ["Adobe Photoshop", "Illustrator"]
   },
-  {
-    id: "15", 
-    title: "Quadrant Technologies - 100K+ LinkedIn Followers",
-    category: "Motion Graphics", // Changed category to "video"
-    description: "Social media graphic celebrating 100K+ LinkedIn followers.",
-    image: quadrant100kImage, 
-    tags: ["Social Media", "Corporate Branding", "LinkedIn"],
-    fullDescription: "Designed and produced a celebratory motion graphic to mark Quadrant reaching 100,000 followers on LinkedIn. The animation highlights brand identity with dynamic visuals, engaging typography, and smooth transitions, creating an impactful and professional social media milestone post.",
-    tools: ["After Effects", "Adobe Premier Pro"]
-  },
+ 
   {
     id: "7",
     title: "Corporate Video Edit",
