@@ -139,10 +139,10 @@ const projects: Project[] = [
     id: "16", 
     title: "AWS Event Video",
     category: "video",
-    description: "Highlight reel for an AWS summit event.",
+    description: "Meet our experts",
     image: awsEventVideoImage, 
-    tags: ["Event Video", "Corporate", "Highlights"],
-    fullDescription: "Created a dynamic highlight video for a major AWS event, capturing keynotes, attendee interactions, and product demonstrations. The video was designed to be fast-paced and engaging, suitable for post-event promotion and internal communication.",
+    tags: ["Event Video", "Corporate", "Intro"],
+    fullDescription: "Created a promotional video for Quadrant’s participation in AWS, spotlighting the theme Meet Quadrant Experts at AWS. The video combined engaging visuals, motion graphics, and branding elements to highlight Quadrant’s expertise, build anticipation, and invite audiences to connect with industry leaders at the event.",
     tools: ["Adobe Premier Pro", "After Effects"],
     videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   },
