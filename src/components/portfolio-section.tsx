@@ -14,6 +14,7 @@ import craveCoImage from 'figma:asset/919e82fb489495d75646ffa710c0ff468f9ced91.p
 import chiranjeeviFlyer from 'figma:asset/28e742897efcf48a8f738df995718f40b4a1e579.png'
 import pawanKalyanFlyer1 from 'figma:asset/a19019561b2ffe62da27c35004f8014d92aad699.png'
 import pawanKalyanFlyer2 from 'figma:asset/3422f4b42369a40ac648f1a904e2b24f34075d32.png'
+import quadrant100kImage from '../assets/100k.jpg' // Import the new image
 
 type Project = {
   id: string
@@ -119,22 +120,32 @@ const projects: Project[] = [
     tools: ["Adobe Photoshop", "Illustrator"]
   },
   {
+    id: "15", // New project ID
+    title: "Quadrant Technologies - 100K+ LinkedIn Followers",
+    category: "graphic",
+    description: "Social media graphic celebrating 100K+ LinkedIn followers.",
+    image: quadrant100kImage, // Using the newly uploaded image
+    tags: ["Social Media", "Milestone", "Corporate Branding", "LinkedIn"],
+    fullDescription: "Designed a celebratory graphic for Quadrant Technologies to announce and commemorate reaching over 100,000 followers on LinkedIn. The design uses vibrant colors and clear messaging to highlight this significant corporate milestone.",
+    tools: ["Adobe Illustrator", "Photoshop"]
+  },
+  {
     id: "7",
-    title: "Quadrant 100K on Linkedin",
+    title: "Corporate Video Edit",
     category: "video",
-    description: "Motion Graphics for Linkedin",
-    image: "https://images.unsplash.com/photo-1502209877429-d7c6df9eb3f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aWRlbyUyMGVkaXRpbmclMjB0aW1lbGluZXxlbnwxfHx8fDE3NTc3NjQ3Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    description: "Professional corporate showreel",
+    image: "https://images.unsplash.com/photo-1502209877429-d7c6df9eb3f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHx2aWRlbyUyMGVkaXRpbmclMjB0aW1lbGluZXxlbnwxfHx8fDE3NTc3NjQ3Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     tags: ["Video Editing", "Motion Graphics", "Corporate"],
     fullDescription: "Produced and edited a dynamic corporate showreel showcasing company achievements and culture. Incorporated motion graphics, professional color grading, and engaging transitions to create a compelling narrative.",
-    tools: ["Adobe Premier Pro", "After Effects"],
-    videoUrl: "https://drive.google.com/file/d/1G_0quzdet9OM6KhCmeugyF76vhhZZSND/view?usp=sharing" // Placeholder video URL
+    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
+    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   },
   {
     id: "8",
     title: "Social Media Campaign",
     category: "video",
     description: "Instagram video content series",
-    image: "https://images.unsplash.com/photo-1575320854760-bfffc3550640?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aWRlbyUyMGVkaXRpbmclMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzU3NzU3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    image: "https://images.unsplash.com/photo-1575320854760-bfffc3550640?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHx2aWRlbyUyMGVkaXRpbmclMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzU3NzU3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     tags: ["Social Media", "Short Form", "Content Creation"],
     fullDescription: "Created a series of engaging short-form video content for Instagram, focusing on brand storytelling and audience engagement. Optimized for mobile viewing with dynamic transitions and compelling narratives.",
     tools: ["Adobe Premier Pro", "After Effects", "Canva"],
@@ -145,7 +156,7 @@ const projects: Project[] = [
     title: "Documentary Showreel",
     category: "video",
     description: "Travel documentary highlights reel",
-    image: "https://images.unsplash.com/photo-1693645325820-03c4be5b7031?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjaW5lbWElMjBjYW1lcmElMjBlcXVpcG1lbnR8ZW58MXx8fHwxNzU3ODQyNzA3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    image: "https://images.unsplash.com/photo-1693645325820-03c4be5b7031?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxjaW5lbWElMjBjYW1lcmElMjBlcXVpcG1lbnR8ZW58MXx8fHwxNzU3ODQyNzA3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     tags: ["Documentary", "Travel", "Cinematic"],
     fullDescription: "Edited and color graded a compelling documentary showreel featuring travel footage from various locations. Focused on storytelling through visual narrative and emotional pacing.",
     tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
