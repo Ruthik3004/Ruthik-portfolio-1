@@ -150,7 +150,7 @@ const projects: Project[] = [
     id: "8",
     title: "Quadrant Technologies Capabilities Showcase",
     category: "video",
-    description: "Instagram video content series",
+    description: "Highlighting Quadrant’s global presence and technological expertise.",
     image: quadrantOverviewVideo, 
     tags: ["Social Media", "Short Form", "Content Creation"],
     fullDescription: "Created a series of engaging short-form video content for Instagram, focusing on brand storytelling and audience engagement. Optimized for mobile viewing with dynamic transitions and compelling narratives.",
