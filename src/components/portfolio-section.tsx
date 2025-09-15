@@ -139,7 +139,7 @@ const projects: Project[] = [
     id: "16", 
     title: "Meet Quadrant Experts at AWS",
     category: "video",
-    description: "Meet our experts",
+    description: "Showcasing Quadrant’s expertise and presence at AWS",
     image: awsEventVideoImage, 
     tags: ["Event Video", "Corporate", "Intro"],
     fullDescription: "Created a promotional video for Quadrant’s participation in AWS, spotlighting the theme Meet Quadrant Experts at AWS. The video combined engaging visuals, motion graphics, and branding elements to highlight Quadrant’s expertise, build anticipation, and invite audiences to connect with industry leaders at the event.",
