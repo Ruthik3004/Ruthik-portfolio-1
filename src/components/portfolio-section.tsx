@@ -159,7 +159,7 @@ const projects: Project[] = [
   },
   {
     id: "9",
-    title: "Documentary Showreel",
+    title: "Bhaskar Gangipamula Birthday",
     category: "video",
     description: "Travel documentary highlights reel",
     image: bhaskarBirthdayVideo, 
