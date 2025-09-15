@@ -12,6 +12,7 @@ import nexaTechImage from 'figma:asset/365008c4d44ee1bc83205cb536564f877f1e4fec.
 import soulSyncImage from 'figma:asset/89f8278c2581ec9383bb1b5baac1099bb7cad226.png'
 import craveCoImage from 'figma:asset/919e82fb489495d75646ffa710c0ff468f9ced91.png'
 import quadrant100kImage from '../assets/100k.jpg'
+import awsEventVideoImage from '../assets/aws-event-video.png' // Import the new image
 
 type Project = {
   id: string
@@ -72,7 +73,7 @@ const projects: Project[] = [
     title: "AWS Event Video",
     category: "video",
     description: "Highlight reel for an AWS summit event.",
-    image: "https://images.unsplash.com/photo-1517292987719-0369a794cd81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxBV1MlMjBldmVudCUyMHZpZGVvfGVufDF8fHx8MTc1Nzg0MzYwMHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    image: awsEventVideoImage, // Updated to use the new image
     tags: ["Event Video", "Corporate", "Highlights"],
     fullDescription: "Created a dynamic highlight video for a major AWS event, capturing keynotes, attendee interactions, and product demonstrations. The video was designed to be fast-paced and engaging, suitable for post-event promotion and internal communication.",
     tools: ["Adobe Premier Pro", "After Effects"],

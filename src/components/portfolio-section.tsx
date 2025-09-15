@@ -14,7 +14,8 @@ import craveCoImage from 'figma:asset/919e82fb489495d75646ffa710c0ff468f9ced91.p
 import chiranjeeviFlyer from 'figma:asset/28e742897efcf48a8f738df995718f40b4a1e579.png'
 import pawanKalyanFlyer1 from 'figma:asset/a19019561b2ffe62da27c35004f8014d92aad699.png'
 import pawanKalyanFlyer2 from 'figma:asset/3422f4b42369a40ac648f1a904e2b24f34075d32.png'
-import quadrant100kImage from '../assets/100k.jpg' // Import the new image
+import quadrant100kImage from '../assets/100k.jpg' 
+import awsEventVideoImage from '../assets/aws-event-video.png' // Import the new image
 
 type Project = {
   id: string
@@ -131,11 +132,11 @@ const projects: Project[] = [
     videoUrl: "https://drive.google.com/file/d/1G_0quzdet9OM6KhCmeugyF76vhhZZSND/view?usp=sharing" 
   },
   {
-    id: "16", // New project ID
+    id: "16", 
     title: "AWS Event Video",
     category: "video",
     description: "Highlight reel for an AWS summit event.",
-    image: "https://images.unsplash.com/photo-1517292987719-0369a794cd81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxBV1MlMjBldmVudCUyMHZpZGVvfGVufDF8fHx8MTc1Nzg0MzYwMHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    image: awsEventVideoImage, // Updated to use the new image
     tags: ["Event Video", "Corporate", "Highlights"],
     fullDescription: "Created a dynamic highlight video for a major AWS event, capturing keynotes, attendee interactions, and product demonstrations. The video was designed to be fast-paced and engaging, suitable for post-event promotion and internal communication.",
     tools: ["Adobe Premier Pro", "After Effects"],
