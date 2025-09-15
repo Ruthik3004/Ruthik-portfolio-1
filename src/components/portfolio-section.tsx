@@ -125,7 +125,7 @@ const projects: Project[] = [
     title: "Corporate Video Edit",
     category: "video",
     description: "Professional corporate showreel",
-    image: "https://images.unsplash.com/photo-1502209877429-d7c6df9eb3f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHx2aWRlbyUyMGVkaXRpbmclMjB0aW1lbGluZXxlbnwxfHx8fDE3NTc3NjQ3Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", // Changed from 100k.jpg
+    image: 100k, 
     tags: ["Video Editing", "Motion Graphics", "Corporate"],
     fullDescription: "Produced and edited a dynamic corporate showreel showcasing company achievements and culture. Incorporated motion graphics, professional color grading, and engaging transitions to create a compelling narrative.",
     tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
