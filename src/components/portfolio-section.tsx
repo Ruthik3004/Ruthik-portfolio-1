@@ -164,8 +164,8 @@ const projects: Project[] = [
     description: "A heartfelt video celebrating visionary leadership.",
     image: bhaskarBirthdayVideo, 
     tags: ["Documentary", "Travel", "Cinematic"],
-    fullDescription: "Edited and color graded a compelling documentary showreel featuring travel footage from various locations. Focused on storytelling through visual narrative and emotional pacing.",
-    tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
+    fullDescription: "Created a tribute video to celebrate the birthday of Bhaskar Gangipamula, Founder and President of Quadrant Technologies. The video combined warm visuals, motion graphics, and thoughtful storytelling to honor his leadership, vision, and the positive impact he has had on the organization and its people.",
+    tools: ["Adobe Premier Pro", "After Effects"],
     videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
   },
   {
