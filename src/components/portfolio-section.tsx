@@ -188,7 +188,7 @@ const projects: Project[] = [
     tags: ["Overview", "Corporate Video", "capabilities"],
     fullDescription: "Produced a comprehensive overview video for Quadrant Technologies, highlighting the company’s services, capabilities, and global presence. The video combined cinematic visuals, motion graphics, and branded storytelling to communicate Quadrant’s value proposition and engage clients and stakeholders effectively.",
     tools: ["Adobe Premier Pro", "After Effects"],
-    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
+    videoUrl: "https://drive.google.com/file/d/13w4W-xl1GGzIsm3vQo7vCX7UlROJI8ke/view?usp=sharing" // Placeholder video URL
   }
 ]
 
