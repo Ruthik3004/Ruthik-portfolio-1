@@ -16,9 +16,10 @@ import pawanKalyanFlyer1 from 'figma:asset/a19019561b2ffe62da27c35004f8014d92aad
 import pawanKalyanFlyer2 from 'figma:asset/3422f4b42369a40ac648f1a904e2b24f34075d32.png'
 import quadrant100kImage from '../assets/100k.jpg' 
 import awsEventVideoImage from '../assets/aws-event-video.png' 
-import quadrantOverviewVideo from '../assets/quadrant_overview_video.png' // New import
-import bhaskarBirthdayVideo from '../assets/bhaskar_birthday_video.png' // New import
-import quadrantTechOverview from '../assets/quadrant_tech_overview.png' // New import
+import quadrantOverviewVideo from '../assets/quadrant_overview_video.png' 
+import bhaskarBirthdayVideo from '../assets/bhaskar_birthday_video.png' 
+import quadrantTechOverview from '../assets/quadrant_tech_overview.png' 
+import musicVideoEditImage from '../assets/music_video_edit.png' // New import for music video
 
 type Project = {
   id: string
@@ -150,7 +151,7 @@ const projects: Project[] = [
     title: "Social Media Campaign",
     category: "video",
     description: "Instagram video content series",
-    image: quadrantOverviewVideo, // Updated to use new image
+    image: quadrantOverviewVideo, 
     tags: ["Social Media", "Short Form", "Content Creation"],
     fullDescription: "Created a series of engaging short-form video content for Instagram, focusing on brand storytelling and audience engagement. Optimized for mobile viewing with dynamic transitions and compelling narratives.",
     tools: ["Adobe Premier Pro", "After Effects", "Canva"],
@@ -161,7 +162,7 @@ const projects: Project[] = [
     title: "Documentary Showreel",
     category: "video",
     description: "Travel documentary highlights reel",
-    image: bhaskarBirthdayVideo, // Updated to use new image
+    image: bhaskarBirthdayVideo, 
     tags: ["Documentary", "Travel", "Cinematic"],
     fullDescription: "Edited and color graded a compelling documentary showreel featuring travel footage from various locations. Focused on storytelling through visual narrative and emotional pacing.",
     tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
@@ -172,7 +173,7 @@ const projects: Project[] = [
     title: "Music Video Edit",
     category: "video",
     description: "Indie artist music video production",
-    image: "https://images.unsplash.com/photo-1674319836004-f9cb376147c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxtdXNpYyUyMHN0dWRpbyUyMHJlY29yZGluZ3xlbnwxfHx8fDE3NTc4MzQ2OTl8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", // Keeping placeholder for now
+    image: musicVideoEditImage, // Updated to use the new image
     tags: ["Music Video", "Creative Editing", "Visual Effects"],
     fullDescription: "Edited and produced a music video for an indie artist, incorporating creative visual effects, synchronized editing, and artistic color grading to complement the musical narrative.",
     tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
@@ -183,7 +184,7 @@ const projects: Project[] = [
     title: "Wedding Highlight Reel",
     category: "video",
     description: "Cinematic wedding videography",
-    image: quadrantTechOverview, // Updated to use new image
+    image: quadrantTechOverview, 
     tags: ["Wedding", "Cinematic", "Emotional"],
     fullDescription: "Crafted an emotional wedding highlight reel that captures the essence of the couple's special day through thoughtful editing, beautiful color grading, and synchronized music selection.",
     tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
