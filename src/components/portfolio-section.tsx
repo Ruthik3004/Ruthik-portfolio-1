@@ -183,9 +183,9 @@ const projects: Project[] = [
     id: "11",
     title: "Quadrant OverView Video",
     category: "video",
-    description: "Cinematic wedding videography",
+    description: "Showcasing Quadrant’s expertise, services, and global presence.",
     image: quadrantTechOverview, 
-    tags: ["Wedding", "Cinematic", "Emotional"],
+    tags: ["Overview", "Corporate Video", "Emotional"],
     fullDescription: "Crafted an emotional wedding highlight reel that captures the essence of the couple's special day through thoughtful editing, beautiful color grading, and synchronized music selection.",
     tools: ["Adobe Premier Pro", "After Effects", "DaVinci Resolve"],
     videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ" // Placeholder video URL
