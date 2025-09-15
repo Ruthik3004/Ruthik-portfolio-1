@@ -170,7 +170,7 @@ const projects: Project[] = [
   },
   {
     id: "10",
-    title: "Ganesh Chaturthi",
+    title: "Ganesh Chaturthi Motion Graphics",
     category: "video",
     description: "Indie artist music video production",
     image: musicVideoEditImage, // Updated to use the new image
